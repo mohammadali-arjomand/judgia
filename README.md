@@ -1,2 +1,2 @@
-# judgia
-A simple judge system for competitive programming
+# Judgia - Judge System
+Judgia is a lightweight desktop judge for competitive programming. Supports C++ code<!--, --> and custom input/output test cases <!--and validator scripts wrriten in Python (soon)-->
